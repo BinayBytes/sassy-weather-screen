@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Weather Clock</string>
-    <string name="date_format" translatable="false">EEEE d MMMM</string>
+    <string name="app_name">Sassy Weather Screen</string>
     <string name="settings_hint">Type a city, then Search</string>
     <string name="search">Search</string>
     <string name="preview">Preview</string>

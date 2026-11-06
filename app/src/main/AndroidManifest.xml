@@ -16,7 +16,7 @@
         android:supportsRtl="true">
 
         <!-- The screensaver. Select it with
-             settings put secure screensaver_components tv.weatherclock/.WeatherDream -->
+             settings put secure screensaver_components tv.sassyweather/.WeatherDream -->
         <service
             android:name=".WeatherDream"
             android:label="@string/app_name"

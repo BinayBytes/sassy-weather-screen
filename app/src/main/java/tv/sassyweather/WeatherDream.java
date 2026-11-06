@@ -1,4 +1,4 @@
-package tv.weatherclock;
+package tv.sassyweather;
 
 import android.service.dreams.DreamService;
 

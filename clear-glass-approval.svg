@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#11126b"/><stop offset=".38" stop-color="#5320b9"/>
+      <stop offset=".69" stop-color="#bd159d"/><stop offset="1" stop-color="#ff8053"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="12%" cy="56%" r="55%"><stop stop-color="#12c4ff" stop-opacity=".9"/><stop offset="1" stop-color="#12c4ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pinkGlow" cx="78%" cy="34%" r="55%"><stop stop-color="#ff82f5" stop-opacity=".85"/><stop offset="1" stop-color="#ff82f5" stop-opacity="0"/></radialGradient>
+    <!-- These are the same clear glass alpha levels proposed for the Android drawable. -->
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".15"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".075"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="topShine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".27"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+    <style>
+      .card{fill:url(#glass);stroke:#fff;stroke-opacity:.86;stroke-width:1.5}
+      .shine{fill:url(#topShine);opacity:.44}
+      .main{font-family:Arial,sans-serif;fill:#fff;text-anchor:middle}
+      .thin{font-family:Arial,sans-serif;font-weight:300;fill:#fff;text-anchor:middle}
+      .medium{font-family:Arial,sans-serif;font-weight:600;fill:#fff;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#blueGlow)"/><rect width="1600" height="900" fill="url(#pinkGlow)"/>
+  <path d="M0 590 C220 440 365 635 595 560 S1020 335 1250 430 S1450 570 1600 480 L1600 900 L0 900Z" fill="#0d68f0" opacity=".52"/>
+  <path d="M0 610 C225 478 365 668 602 580 S1010 363 1252 456 S1450 590 1600 510" fill="none" stroke="#b8d9ff" stroke-opacity=".6" stroke-width="3"/>
+  <path d="M678 825 C990 630 1110 677 1322 735 S1504 712 1600 642 L1600 900 L670 900Z" fill="#ef5b89" opacity=".55"/>
+  <path d="M682 824 C990 628 1110 675 1320 733 S1504 710 1600 640" fill="none" stroke="#ffbcdf" stroke-opacity=".55" stroke-width="3"/>
+  <text x="800" y="185" class="thin" font-size="156">14:12</text>
+  <text x="800" y="252" class="main" font-size="34">Thursday, 5 November</text>
+
+  <rect x="420" y="315" width="760" height="140" rx="31" class="card"/>
+  <rect x="423" y="318" width="754" height="58" rx="28" class="shine"/>
+  <path d="M450 320 H1150" stroke="#fff" stroke-opacity=".4" stroke-width="1" filter="url(#glow)"/>
+  <text x="520" y="401" class="main" font-size="64">🌤</text>
+  <text x="645" y="416" class="medium" font-size="70">31</text><text x="738" y="376" class="medium" font-size="25">°C</text>
+  <line x1="815" y1="345" x2="815" y2="425" stroke="#fff" stroke-opacity=".64"/>
+  <text x="970" y="377" class="medium" font-size="28">Mainly Clear</text>
+  <text x="970" y="416" class="main" font-size="20">H 31°   L 24°  •  Feels 35°</text>
+
+  <g>
+    <rect x="420" y="480" width="200" height="142" rx="25" class="card"/><rect x="423" y="483" width="194" height="45" rx="23" class="shine"/>
+    <rect x="700" y="480" width="200" height="142" rx="25" class="card"/><rect x="703" y="483" width="194" height="45" rx="23" class="shine"/>
+    <rect x="980" y="480" width="200" height="142" rx="25" class="card"/><rect x="983" y="483" width="194" height="45" rx="23" class="shine"/>
+    <text x="520" y="522" class="medium" font-size="25">Fri</text><text x="520" y="568" class="main" font-size="37">🌧</text><text x="520" y="603" class="medium" font-size="23">30°  23°</text>
+    <text x="800" y="522" class="medium" font-size="25">Sat</text><text x="800" y="568" class="main" font-size="37">🌧</text><text x="800" y="603" class="medium" font-size="23">30°  23°</text>
+    <text x="1080" y="522" class="medium" font-size="25">Sun</text><text x="1080" y="568" class="main" font-size="37">☀</text><text x="1080" y="603" class="medium" font-size="23">29°  22°</text>
+  </g>
+  <rect x="683" y="675" width="234" height="57" rx="29" class="card"/><rect x="686" y="678" width="228" height="18" rx="18" class="shine"/>
+  <text x="800" y="711" class="medium" font-size="20">●  Your location</text>
+  <text x="800" y="792" class="main" font-size="17" fill-opacity=".84">CLEAR GLASS PREVIEW — background remains visible through every card</text>
+</svg>
